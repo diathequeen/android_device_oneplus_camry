@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from OnePlus Nord CE4 Lite 5G (CPH2621_16.0.5.1200(EX01)).
+## are from OnePlus Nord CE4 Lite 5G (CPH2621_16.0.5.1301(EX01)).
 
 # odm/etc/camera/CameraHWConfiguration.config: file expected to be fixed up, but pre-fixup hash and post-fixup hash are the same
 # odm/lib64/aiframe/libaiboost_qnn_external_delegate.so: fixed up
@@ -904,7 +904,7 @@ odm/lib64/libAncHumBokeh.so
 odm/lib64/libAncHumBokehPost.so
 odm/lib64/libAncHumVideoBase.so
 odm/lib64/libAncHumanDoubleExposure.so
-odm/lib64/libAncHumanRetain.so
+# odm/lib64/libAncHumanRetain.so // This lib is always 32-bit despite it being put in /lib64. A reason to create an issue on OnePlusOSS GitHub. Commented out because 2ND ARCH is disabled in the tree.
 odm/lib64/libAncHumanSegFigureFusion.so
 odm/lib64/libAncSegmentSdk.so
 odm/lib64/libBokehPre.so
