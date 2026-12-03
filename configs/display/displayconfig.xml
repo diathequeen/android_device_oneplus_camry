@@ -2,7 +2,6 @@
 <displayConfiguration>
   <densityMapping>
     <density>
-    <density>
       <height>1080</height>
       <width>1920</width>
       <density>320</density>
@@ -13,7 +12,6 @@
       <density>395</density>
     </density>
   </densityMapping>
-
   <highBrightnessMode enabled="true">
     <transitionPoint>0.85</transitionPoint>
     <minimumHdrPercentOfScreen>0.1</minimumHdrPercentOfScreen>
