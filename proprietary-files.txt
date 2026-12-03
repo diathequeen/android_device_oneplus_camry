@@ -921,7 +921,7 @@ odm/lib64/libImageWarpMask.so;FIX_SONAME
 odm/lib64/libNamaWrapper.so
 odm/lib64/libOPAlgoCamAiBeautyFaceRetouchCn.so
 odm/lib64/libOPLUSMotionDetection.so
-odm/lib64/libOPLUS_SCPortrait.so
+odm/lib64/libOPLUS_SCPortrait.so;FIX_SONAME
 odm/lib64/libOplusSecurity.so
 odm/lib64/libPerfectColor.so
 odm/lib64/libPerfectlyClearCruxOpt.so
@@ -952,7 +952,7 @@ odm/lib64/libalogencrypt.so
 odm/lib64/libancbase_rt_bokeh.so;FIX_SONAME
 odm/lib64/libancbase_segment.so
 odm/lib64/libaps_frame_registration.so
-odm/lib64/libapsdarksight.so
+odm/lib64/libapsdarksight.so;FIX_SONAME
 odm/lib64/libapsexif.so
 odm/lib64/libapsjpeg.so
 odm/lib64/libapspng.so
@@ -969,7 +969,7 @@ odm/lib64/libarcsoft_high_dynamic_range.so
 odm/lib64/libarcsoft_high_dynamic_range_couple.so
 odm/lib64/libarcsoft_lensstaindetection.so
 odm/lib64/libarcsoft_low_light_hdr.so
-odm/lib64/libarcsoft_low_light_hdr_for_neon.so
+odm/lib64/libarcsoft_low_light_hdr_for_neon.so;FIX_SONAME
 odm/lib64/libarcsoft_scbokeh_video.so
 odm/lib64/libarcsoft_smart_denoise.so
 odm/lib64/libarcsoft_super_night_raw.so
@@ -1000,7 +1000,7 @@ odm/lib64/libosie_process.so
 odm/lib64/libosie_stub.so
 odm/lib64/libpngwrapper.so
 odm/lib64/libportrait_repair_ppl3_ocl.so
-odm/lib64/libportrait_repair_symbols_ppl3_ocl.so
+odm/lib64/libportrait_repair_symbols_ppl3_ocl.so;FIX_SONAME
 odm/lib64/libremosaic_wrapper.so
 odm/lib64/libroi.so
 odm/lib64/libsaveshaderbin.so
