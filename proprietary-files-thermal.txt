@@ -1,0 +1,7 @@
+## All proprietary files from this list, unless pinned and noted otherwise,
+## are from OnePlus Nord CE4 Lite 5G (CPH2621_16.0.5.1301(EX01)).
+
+# Thermal engine
+odm/etc/temperature_profile/sys_thermal_control_config.xml
+odm/etc/temperature_profile/sys_thermal_control_config.xml:vendor/etc/charger_cool_down.conf
+vendor/etc/thermal-engine.conf
