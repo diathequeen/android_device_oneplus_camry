@@ -121,6 +121,7 @@ module = ExtractUtilsModule(
     namespace_imports=namespace_imports,
     add_firmware_proprietary_file=True,
 )
+module.add_proprietary_file('proprietary-files-thermal.txt') # add separate prop-files for thermals
 
 if __name__ == '__main__':
     utils = ExtractUtils.device_with_common(
