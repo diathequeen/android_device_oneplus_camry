@@ -904,7 +904,7 @@ odm/lib64/libAncHumBokeh.so
 odm/lib64/libAncHumBokehPost.so
 odm/lib64/libAncHumVideoBase.so
 odm/lib64/libAncHumanDoubleExposure.so
-odm/lib64/libAncHumanRetain.so
+# odm/lib64/libAncHumanRetain.so // camry_blobs/camryEEA_16.0.5.1301/odm/lib64/libAncHumanRetain.so: ELF 32-bit LSB shared object, ARM, EABI5 version 1 (SYSV), dynamically linked, for Android 24, built by NDK r21b (6352462), BuildID[sha1]=aba69c90eb2e5f3f3b2f02e7cfc056e1444a6f6f, stripped -- OnePlus put ARM lib beside ARM64 libs...
 odm/lib64/libAncHumanSegFigureFusion.so
 odm/lib64/libAncSegmentSdk.so
 odm/lib64/libBokehPre.so
