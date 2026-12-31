@@ -18,5 +18,10 @@ TARGET_OTA_ASSERT_DEVICE := OP5D49L1
 # Display
 TARGET_SCREEN_DENSITY := 395
 
+# Properties
+TARGET_ODM_PROP += $(DEVICE_PATH)/properties/odm.prop
+TARGET_SYSTEM_EXT_PROP += $(DEVICE_PATH)/properties/system_ext.prop
+TARGET_VENDOR_PROP += $(DEVICE_PATH)/properties/vendor.prop
+
 # Include the proprietary files BoardConfig.
 include vendor/oneplus/camry/BoardConfigVendor.mk
