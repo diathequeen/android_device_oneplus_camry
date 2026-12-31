@@ -42,6 +42,10 @@ PRODUCT_PACKAGES += \
     firmware_wlan_mac.bin_symlink \
     firmware_WCNSS_qcom_cfg.ini_symlink
 
+# Init
+PRODUCT_PACKAGES += \
+    init.device.rc
+
 # Inherit from the common OEM chipset makefile.
 $(call inherit-product, device/oneplus/sm6375-common/common.mk)
 
